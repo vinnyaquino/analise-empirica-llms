@@ -4,19 +4,44 @@ Substituam os campos entre colchetes. Preservem os títulos, os nomes dos perfis
 
 ## Identificação e ambiente
 
-- Integrantes: [nomes completos da dupla ou trio]
-- artifactId: [valor no pom.xml]
-- Java: [versão]
-- Maven: [versão]
-- Sistema operacional: [nome e versão]
+- Integrantes: Leandro Ferreira Henrique e Vinícius Aquino de Melo
+- artifactId: `LeandroFerreiraHenrique-ViniciusAquinoDeMelo`
+- Java: OpenJDK 21.0.13.1
+- Maven: Apache Maven 3.8.7
+- Sistema operacional: Ubuntu 24.04.5 LTS, x86_64
+
+## Checkpoint 1 — Configuração do acesso à LLM via API
+
+- Marco previsto no cronograma: 17/11/2026.
+- Execução realizada: 24/11/2026 às 19:46:08 (America/Fortaleza, UTC−03:00).
+- Comando: `python3 scripts/gerar_testes_llm.py piloto --saida evidencias-piloto`.
+- Resultado: `piloto: ok`, HTTP 200, modelo retornado `openai/gpt-oss-120b`.
+- Prompt: `Responda apenas com a soma de 2 e 3.`
+- Resposta recebida: `5`.
+- Tentativas: 1; nenhuma falha registrada na consulta.
+
+O acesso foi configurado no arquivo local `.env`, ignorado pelo Git. Na execução, a variável `GROQ_API_KEY` do ambiente do processo foi removida com `env -u GROQ_API_KEY` para garantir o uso da chave configurada nesse arquivo. As evidências foram verificadas e não contêm a credencial.
+
+| Evidência | Arquivo |
+|---|---|
+| Configuração do piloto | [plano.json](evidencias-piloto/plano.json) |
+| Registro da execução | [eventos.jsonl](evidencias-piloto/eventos.jsonl) |
+| Estado final | [resumo.json](evidencias-piloto/resumo.json) |
+| Prompt enviado | [prompt.md](evidencias-piloto/piloto/prompt.md) |
+| Corpo da requisição | [requisicao.json](evidencias-piloto/piloto/requisicao.json) |
+| Resposta original da API | [resposta-bruta.json](evidencias-piloto/piloto/tentativas/001/resposta-bruta.json) |
+| Texto da resposta | [resposta.txt](evidencias-piloto/piloto/tentativas/001/resposta.txt) |
+| Metadados da consulta | [metadados.json](evidencias-piloto/piloto/tentativas/001/metadados.json) |
 
 ## Reprodução das consultas por API
 
+As consultas oficiais das doze suítes ainda não foram iniciadas. Os campos e links desta seção serão completados nas próximas entregas; as evidências do piloto estão registradas acima.
+
 - Configuração oficial: Groq Free, `openai/gpt-oss-120b`
-- Python: [versão]
+- Python: 3.12.3
 - Plano congelado: [manifesto](plano-llm/manifesto.json)
 - Ordem, tentativas e metadados: [log da API](evidencias/eventos.jsonl)
-- Comando utilizado: `python3 scripts/gerar_testes_llm.py gerar`
+- Comando previsto para a geração oficial: `python3 scripts/gerar_testes_llm.py gerar`
 - Instruções de acesso, validação e reprodução: [guia do projeto](docs/consulta-llm.md)
 - Incidentes e desvios observados: [perfis afetados e descrição, ou nenhum]
 

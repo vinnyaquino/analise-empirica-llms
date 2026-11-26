@@ -47,11 +47,15 @@ As consultas oficiais das doze suítes ainda não foram iniciadas. Os campos e l
 
 ## Análises anteriores às consultas
 
-Preencham os arquivos abaixo antes da geração. Registrem as classes de equivalência, os valores-limite, as tabelas de decisão e as obrigações de cobertura aplicáveis. Justifiquem critérios dispensados quando necessário. Os casos concretos e seus oráculos serão projetados pela LLM e discutidos após a geração.
+Para o checkpoint 2, previsto para 24/11, os três arquivos abaixo registram classes de equivalência, valores-limite, tabelas de decisão e obrigações de cobertura. A parte caixa-preta usa as especificações; a parte caixa-branca aponta as decisões e os caminhos das implementações. Os casos completos e os testes JUnit ficam para a etapa de geração.
 
 - [Aluguel](analises/aluguel.md)
 - [Pôquer](analises/poquer.md)
 - [Acadêmico](analises/academico.md)
+
+No aluguel, a atenção ficou nas faixas de cobrança e nas combinações que permitem ou impedem descontos. No pôquer, nas entradas inválidas, na prioridade das classificações e no uso do ás. No acadêmico, nos limites de frequência e notas e na ordem dos arredondamentos. As tabelas de caixa-branca também indicam quando uma condição só é avaliada depois de outra ser atendida.
+
+Conferência local: a montagem dos 12 prompts e a verificação de seus hashes passaram com `preparar --plano target/plano-llm-checkpoint2-final` e `verificar --plano target/plano-llm-checkpoint2-final`, usando `python3 scripts/gerar_testes_llm.py`. Essa pasta é apenas uma conferência local, sem consulta à API. O plano oficial será preparado na próxima etapa.
 
 ## Execuções e evidências
 

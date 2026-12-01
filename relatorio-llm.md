@@ -80,7 +80,7 @@ Em testes executados, registrem o total do Surefire e informem falhas, erros e i
 
 | Perfil | Testes no Surefire | Falhas | Erros | Ignorados | Exclusões | Linhas cobertas/total | Ramos cobertos/total | KILLED/total | SURVIVED | NO_COVERAGE | TIMED_OUT | Outros estados |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| aluguel-completa | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] |
+| aluguel-completa | 28 | 0 | 0 | 0 | 0 | 54/54 | 45/48 | 35/40 | 5 | 0 | 0 | 0 |
 | aluguel-sem-codigo | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] |
 | aluguel-sem-especificacao | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] |
 | aluguel-sem-analise | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] | [valor] |
@@ -143,3 +143,12 @@ Para cada funcionalidade, citem IDs dos casos, métodos JUnit ou trechos das evi
 - aluguel: [análise]
 - poquer: [análise]
 - academico: [análise]
+
+## Checkpoint 3 — Prompts completos e dados iniciais
+
+- Plano oficial preparado e verificado com `preparar` e `verificar` e congelado no commit `8b86f05` em 01/12/2026, antes da primeira consulta oficial. Manifesto: [plano-llm/manifesto.json](plano-llm/manifesto.json).
+- Consultas oficiais iniciadas em 01/12/2026 às 21:15 UTC ([eventos.jsonl](evidencias/eventos.jsonl)). Python 3.12.10 no Windows 11.
+- Resultado: 11 de 12 perfis com HTTP 200 e motivo de término `stop`, sem respostas truncadas.
+- Incidente: `aluguel-sem-especificacao` foi recusado com HTTP 413. A Groq informou "Request too large… TPM: Limit 8000, Requested 8239" (`x-request-id` `req_01m8sqgfvyew6b4rzk9bwf1ttq`). O erro é determinístico no plano Free, porque o prompt congelado mais o teto de 4.096 tokens excedem o limite por minuto. Não alteramos prompts nem parâmetros e solicitamos orientação ao docente. Como o script interrompe a fila nesse erro, os perfis seguintes foram executados individualmente com `--perfil`, na ordem prevista.
+- Vários perfis receberam HTTP 429 transitório e foram concluídos na nova tentativa automática do script.
+- Primeira medição: `aluguel-completa`, com 28 testes, 54/54 linhas, 45/48 ramos e 35/40 mutantes mortos. Houve um oráculo incorreto corrigido pela especificação, e o tsDetect ficou ND por não reconhecer classes `@Nested` ([registro](evidencias/aluguel-completa/registro.md)).

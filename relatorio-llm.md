@@ -43,7 +43,7 @@ As consultas oficiais das doze suítes ainda não foram iniciadas. Os campos e l
 - Ordem, tentativas e metadados: [log da API](evidencias/eventos.jsonl)
 - Comando previsto para a geração oficial: `python3 scripts/gerar_testes_llm.py gerar`
 - Instruções de acesso, validação e reprodução: [guia do projeto](docs/consulta-llm.md)
-- Incidentes e desvios observados: [perfis afetados e descrição, ou nenhum]
+- Incidentes e desvios observados: aluguel-sem-especificacao recusado com HTTP 413 (limite de 8.000 tokens por minuto do plano Free). Ver seção Checkpoint 3.
 
 ## Análises anteriores às consultas
 
@@ -61,7 +61,7 @@ Conferência local: a montagem dos 12 prompts e a verificação de seus hashes p
 
 | Perfil | Comando executado | Resultado da execução e justificativa, se necessário | Registro |
 |---|---|---|---|
-| aluguel-completa | [comando] | [resultado] | [registro](evidencias/aluguel-completa/registro.md) |
+| aluguel-completa | `.\mvnw.cmd "-Paluguel-completa,medir,tsdetect" "-Dpython.executable=python" verify` | 28 testes, sem falhas após correção de um oráculo; tsDetect recusou a medição (classes `@Nested`) | [registro](evidencias/aluguel-completa/registro.md) |
 | aluguel-sem-codigo | [comando] | [resultado] | [registro](evidencias/aluguel-sem-codigo/registro.md) |
 | aluguel-sem-especificacao | [comando] | [resultado] | [registro](evidencias/aluguel-sem-especificacao/registro.md) |
 | aluguel-sem-analise | [comando] | [resultado] | [registro](evidencias/aluguel-sem-analise/registro.md) |
@@ -99,7 +99,7 @@ Usem o `summary.json` do tsDetect para registrar os métodos reconhecidos e as c
 
 | Perfil | Métodos reconhecidos | Total de ocorrências | Tipos e contagens | Evidência ou justificativa de ND |
 |---|---|---|---|---|
-| aluguel-completa | [valor] | [valor] | [tipos e contagens] | [link ou motivo] |
+| aluguel-completa | ND | ND | ND | O tsDetect reconheceu 8 de 28 métodos por não percorrer classes `@Nested`; ver [registro](evidencias/aluguel-completa/registro.md) |
 | aluguel-sem-codigo | [valor] | [valor] | [tipos e contagens] | [link ou motivo] |
 | aluguel-sem-especificacao | [valor] | [valor] | [tipos e contagens] | [link ou motivo] |
 | aluguel-sem-analise | [valor] | [valor] | [tipos e contagens] | [link ou motivo] |

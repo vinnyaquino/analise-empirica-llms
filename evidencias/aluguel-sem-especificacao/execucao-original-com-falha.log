@@ -1,0 +1,96 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --< br.com.aluguelcarros:LeandroFerreiraHenrique-ViniciusAquinoDeMelo >--
+[INFO] Building LeandroFerreiraHenrique-ViniciusAquinoDeMelo 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (instrumentar-experimento) @ LeandroFerreiraHenrique-ViniciusAquinoDeMelo ---
+[INFO] argLine set to -javaagent:C:\\Users\\leand\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\leand\\Downloads\\Projetos\\analise-empirica-llms\\target\\jacoco-aluguel-sem-especificacao.exec,append=false
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ LeandroFerreiraHenrique-ViniciusAquinoDeMelo ---
+[INFO] skip non existing resourceDirectory C:\Users\leand\Downloads\Projetos\analise-empirica-llms\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ LeandroFerreiraHenrique-ViniciusAquinoDeMelo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ LeandroFerreiraHenrique-ViniciusAquinoDeMelo ---
+[INFO] skip non existing resourceDirectory C:\Users\leand\Downloads\Projetos\analise-empirica-llms\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ LeandroFerreiraHenrique-ViniciusAquinoDeMelo ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ LeandroFerreiraHenrique-ViniciusAquinoDeMelo ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running br.com.aluguelcarros.SuiteSemEspecificacao
+[ERROR] Tests run: 30, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.170 s <<< FAILURE! -- in br.com.aluguelcarros.SuiteSemEspecificacao
+[ERROR] br.com.aluguelcarros.SuiteSemEspecificacao.fidelidadePrataValida -- Time elapsed: 0.012 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <758.10> but was: <718.20>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at br.com.aluguelcarros.SuiteSemEspecificacao.fidelidadePrataValida(SuiteSemEspecificacao.java:132)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] br.com.aluguelcarros.SuiteSemEspecificacao.seguroCompleto -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <495.00> but was: <477.00>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at br.com.aluguelcarros.SuiteSemEspecificacao.seguroCompleto(SuiteSemEspecificacao.java:220)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] br.com.aluguelcarros.SuiteSemEspecificacao.fidelidadePrataComAtrasoAnterior -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <798.00> but was: <756.00>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at br.com.aluguelcarros.SuiteSemEspecificacao.fidelidadePrataComAtrasoAnterior(SuiteSemEspecificacao.java:140)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   SuiteSemEspecificacao.fidelidadePrataComAtrasoAnterior:140 expected: <798.00> but was: <756.00>
+[ERROR]   SuiteSemEspecificacao.fidelidadePrataValida:132 expected: <758.10> but was: <718.20>
+[ERROR]   SuiteSemEspecificacao.seguroCompleto:220 expected: <495.00> but was: <477.00>
+[INFO] 
+[ERROR] Tests run: 30, Failures: 3, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.041 s
+[INFO] Finished at: 2026-12-08T15:35:11-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project LeandroFerreiraHenrique-ViniciusAquinoDeMelo: There are test failures.
+[ERROR] 
+[ERROR] See C:\Users\leand\Downloads\Projetos\analise-empirica-llms\target\surefire-reports\aluguel-sem-especificacao for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

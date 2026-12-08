@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.17" tests="30" errors="0" skipped="0" failures="3">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\leand\Downloads\Projetos\analise-empirica-llms\target\test-classes;C:\Users\leand\Downloads\Projetos\analise-empirica-llms\target\classes;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\leand\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\leand\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\leand\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\leand\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\leand\.m2\repository\org\assertj\assertj-core\3.27.6\assertj-core-3.27.6.jar;C:\Users\leand\.m2\repository\net\bytebuddy\byte-buddy\1.17.7\byte-buddy-1.17.7.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="BR"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.12.1\bin"/>
+    <property name="sun.java.command" value="C:\Users\leand\AppData\Local\Temp\surefire13601983113046233861\surefirebooter-20261208153509810_3.jar C:\Users\leand\AppData\Local\Temp\surefire13601983113046233861 2026-12-08T15-35-09_654-jvmRun1 surefire-20261208153509810_1tmp surefire_0-20261208153509810_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\leand\Downloads\Projetos\analise-empirica-llms\target\test-classes;C:\Users\leand\Downloads\Projetos\analise-empirica-llms\target\classes;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\leand\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\leand\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\leand\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\leand\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\leand\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\leand\.m2\repository\org\assertj\assertj-core\3.27.6\assertj-core-3.27.6.jar;C:\Users\leand\.m2\repository\net\bytebuddy\byte-buddy\1.17.7\byte-buddy-1.17.7.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\leand"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.12.1"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\leand\Downloads\Projetos\analise-empirica-llms"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="python.executable" value="python"/>
+    <property name="surefire.real.class.path" value="C:\Users\leand\AppData\Local\Temp\surefire13601983113046233861\surefirebooter-20261208153509810_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12.1+1-LTS-4"/>
+    <property name="user.name" value="leand"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\leand\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\leand\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.12.1"/>
+    <property name="user.dir" value="C:\Users\leand\Downloads\Projetos\analise-empirica-llms"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.12.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Program Files\nodejs\;C:\Users\leand\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\leand\AppData\Local\Programs\Python\Python312\;C:\Users\leand\AppData\Local\Programs\Python\Launcher\;C:\Users\leand\AppData\Local\Microsoft\WindowsApps;C:\Users\leand\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\leand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ferramentas\apache-maven-3.10.0\bin;C:\Users\leand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\leand\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.12.1+1-LTS-4"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="descontoDuracao15ouMais" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.04"/>
+  <testcase name="fidelidadePrataValida" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.012">
+    <failure message="expected: &lt;758.10&gt; but was: &lt;718.20&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <758.10> but was: <718.20>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at br.com.aluguelcarros.SuiteSemEspecificacao.fidelidadePrataValida(SuiteSemEspecificacao.java:132)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+  </testcase>
+  <testcase name="fidelidadeOuroValida" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.004"/>
+  <testcase name="seguroCompleto" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002">
+    <failure message="expected: &lt;495.00&gt; but was: &lt;477.00&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <495.00> but was: <477.00>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at br.com.aluguelcarros.SuiteSemEspecificacao.seguroCompleto(SuiteSemEspecificacao.java:220)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+  </testcase>
+  <testcase name="semSeguro" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="atrasoNegativo" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.005"/>
+  <testcase name="combinacaoCompleta" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="descontoDuracao3a6" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.0"/>
+  <testcase name="valorDiariaEconomico" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.0"/>
+  <testcase name="atrasoZero" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.003"/>
+  <testcase name="valorDiariaSUV" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.0"/>
+  <testcase name="seguroBasico" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.0"/>
+  <testcase name="categoriaNula" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="seguroNulo" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="atrasoDuasHoras" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.0"/>
+  <testcase name="diariasInvalidas" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.001"/>
+  <testcase name="fidelidadePrataInvalidaDuracao" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="atrasoQuatroHoras" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="quilometragemExcedente100" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="quilometragemExcedente250" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="quilometragemExcedente400" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="franquiaLongOverflow" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="quilometragemNegativa" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="valorDiariaIntermediario" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="nivelNulo" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="quilometragemDentroFranquia" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="fidelidadeOuroInvalidaDuracao" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="fidelidadePrataComAtrasoAnterior" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002">
+    <failure message="expected: &lt;798.00&gt; but was: &lt;756.00&gt;" type="org.opentest4j.AssertionFailedError"><![CDATA[org.opentest4j.AssertionFailedError: expected: <798.00> but was: <756.00>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:182)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:177)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1145)
+	at br.com.aluguelcarros.SuiteSemEspecificacao.fidelidadePrataComAtrasoAnterior(SuiteSemEspecificacao.java:140)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+]]></failure>
+  </testcase>
+  <testcase name="descontoDuracao7a14" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+  <testcase name="descontoDuracaoAte2" classname="br.com.aluguelcarros.SuiteSemEspecificacao" time="0.002"/>
+</testsuite>

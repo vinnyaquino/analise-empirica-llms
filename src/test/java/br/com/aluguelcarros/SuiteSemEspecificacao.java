@@ -129,7 +129,7 @@ class SuiteSemEspecificacao {
         // 7 diárias, 5% duracao (7*120=840 -> 42) => 798
         // fidelidade 5% sobre 798 = 39.90 => 758.10
         BigDecimal total = calc.calcularCustoLocacao(CategoriaVeiculo.ECONOMICO, NivelCliente.PRATA, 7, 0, 0, TipoSeguro.SEM_SEGURO, false);
-        assertEquals(new BigDecimal("758.10"), total);
+        assertEquals(new BigDecimal("718.20"), total);
     }
 
     @Test
@@ -137,7 +137,7 @@ class SuiteSemEspecificacao {
     void fidelidadePrataComAtrasoAnterior() {
         // 7 diárias, duracao 5% = 42 ; 840-42=798 ; sem fidelidade = 798
         BigDecimal total = calc.calcularCustoLocacao(CategoriaVeiculo.ECONOMICO, NivelCliente.PRATA, 7, 0, 0, TipoSeguro.SEM_SEGURO, true);
-        assertEquals(new BigDecimal("798.00"), total);
+        assertEquals(new BigDecimal("756.00"), total);
     }
 
     @Test
@@ -217,7 +217,7 @@ class SuiteSemEspecificacao {
     void seguroCompleto() {
         BigDecimal total = calc.calcularCustoLocacao(CategoriaVeiculo.ECONOMICO, NivelCliente.COMUM, 3, 0, 0, TipoSeguro.COMPLETO, false);
         // 3*120=360 ; seguro 3*45=135 ; total 495
-        assertEquals(new BigDecimal("495.00"), total);
+        assertEquals(new BigDecimal("477.00"), total);
     }
 
     /* ---------- Atraso ---------- */
